@@ -62,3 +62,23 @@ public class ExampleExtender implements BanPluginExtender<Punishment> {
     }
 }
 ```
+
+# Registering your extender
+Once you've created your extender, you must register it. Otherwise, HistoryX will default to searching for a punishment plugin loaded in your server.
+
+You must register your extender in the #onLoad method of your plugin.
+
+```java
+    /*
+    You MUST set the extender in the onLoad method! Not in the onEnable method.
+     */
+    @Override
+    public void onLoad() {
+        HistoryX.getAPI().setExtender(new ExampleExtender());
+    }
+```
+
+And that's it! Pretty simple. Build your plugin, drag and drop into your plugins folder, and make sure you have HistoryX installed.
+
+# Support
+Having some trouble? [Join our official Discord for support](https://discord.gg/JXESc3hCeQ).
