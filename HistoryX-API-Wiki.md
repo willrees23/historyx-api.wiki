@@ -1,0 +1,1 @@
+Welcome to the HistoryX API Wiki! This wiki shows how to setup and start using the HistoryX API.
