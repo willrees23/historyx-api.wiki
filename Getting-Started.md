@@ -19,16 +19,32 @@ Adding a repository is not needed, and make sure that `<scope>` is set to `provi
 ```
 
 ## Gradle
-### Gradle Groovy:
+### Gradle Groovy
 ```gradle
 dependencies {
     implementation 'dev.wand.HistoryX:api:{version}'
 }
 ```
 
-### Kotlin DSL:
+### Kotlin DSL
 ```gradle
 dependencies {
     implementation("dev.wand.HistoryX:api:{version}")
 }
 ```
+
+# Editing plugin.yml
+You need to make sure that your plugin depends on HistoryX.
+
+You can do this by adding `depends: [ HistoryX ]` to your plugin.yml.
+
+Here's a full example:
+```yaml
+name: HistoryXAPI-Example
+version: '1.0.0'
+main: dev.wand.historyXAPIExample.HistoryXAPIExample
+api-version: '1.13'
+depends: [ HistoryX ]
+```
+
+Now you're ready to start using the API!
