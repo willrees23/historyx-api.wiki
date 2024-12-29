@@ -1,1 +1,0 @@
-[![](https://jitpack.io/v/willrees23/historyx-api.svg)](https://jitpack.io/#willrees23/historyx-api) 
