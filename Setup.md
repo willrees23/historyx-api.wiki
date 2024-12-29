@@ -3,13 +3,20 @@ You can see a full plugin example at this link:
 https://github.com/willrees23/historyx-api-example
 
 # Installation
-HistoryX's API is distributed through GitHub packages. You can see all packages on [this page](https://github.com/willrees23/historyx-api/packages/).
+HistoryX's API is distributed through JitPack.
 
 You will need to use Maven or Gradle to add the API as a dependency.
 
 ## Maven
-Adding a repository is not needed, and make sure that `<scope>` is set to `provided`!
+
 ``` xml
+<repositories>
+	<repository>
+		<id>jitpack.io</id>
+		<url>https://jitpack.io</url>
+	</repository>
+</repositories>
+
 <dependency>
     <groupId>dev.wand.HistoryX</groupId>
     <artifactId>api</artifactId>
@@ -19,17 +26,18 @@ Adding a repository is not needed, and make sure that `<scope>` is set to `provi
 ```
 
 ## Gradle
-### Gradle Groovy
-```gradle
-dependencies {
-    implementation 'dev.wand.HistoryX:api:{version}'
-}
-```
 
-### Kotlin DSL
 ```gradle
+dependencyResolutionManagement {
+	repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+	repositories {
+		mavenCentral()
+		maven { url 'https://jitpack.io' }
+	}
+}
+
 dependencies {
-    implementation("dev.wand.HistoryX:api:{version}")
+	implementation 'com.github.willrees23:historyx-api:1.0.1'
 }
 ```
 
