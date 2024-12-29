@@ -18,10 +18,9 @@ You will need to use Maven or Gradle to add the API as a dependency.
 </repositories>
 
 <dependency>
-    <groupId>dev.wand.HistoryX</groupId>
-    <artifactId>api</artifactId>
-    <version>{version}</version>
-    <scope>provided</scope>
+	<groupId>com.github.willrees23</groupId>
+	<artifactId>historyx-api</artifactId>
+	<version>{version}</version>
 </dependency>
 ```
 
@@ -37,7 +36,7 @@ dependencyResolutionManagement {
 }
 
 dependencies {
-	implementation 'com.github.willrees23:historyx-api:1.0.1'
+	implementation 'com.github.willrees23:historyx-api:{version}'
 }
 ```
 
